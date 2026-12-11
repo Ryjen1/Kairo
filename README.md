@@ -4,7 +4,9 @@
 
 Kairo is a consent and policy layer for autonomous LP management on Base. A user installs the **Aerodrome Steward** agent, sets a leash in plain English ("rebalance up to $500, only into vetted pools, only if APR uplift beats 4%"), and Kairo enforces it. Every decision lands as a public, verifiable receipt.
 
-[Live demo](https://kairo.dev) · [Demo video](#) · [Documentation](./docs/PRODUCT.md) · [Architecture](./docs/ARCHITECTURE.md)
+[Public demo](https://kairo-chi-red.vercel.app/demo) · [Demo video](#) · [Documentation](./docs/PRODUCT.md) · [Architecture](./docs/ARCHITECTURE.md)
+
+Replay sample policy decisions without signing in, or choose **Try the live agent** to open the read-only kairo agent on Aomi staging.
 
 ---
 
@@ -116,6 +118,7 @@ Full system diagram and trust boundaries in [`docs/ARCHITECTURE.md`](./docs/ARCH
 kairo/
 ├── apps/
 │   ├── web/                 # Next.js 15 — dashboard, public receipts, API
+│   ├── demo/                # Standalone static policy replay for Vercel
 │   └── mcp/                 # MCP server for any MCP-compatible agent
 ├── packages/
 │   ├── policy/              # LP-aware policy engine (pure TS, 39 tests)

@@ -1,4 +1,5 @@
 packages:
   - "apps/*"
+  - "!apps/demo" # The public static demo has its own lockfile.
   - "packages/*"
   - "agents/*"
