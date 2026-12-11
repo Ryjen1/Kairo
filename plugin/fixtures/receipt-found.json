@@ -1,0 +1,38 @@
+{
+  "tool": "get_receipt",
+  "args": { "hash": "0xabababababababababababababababababababababababababababababababab" },
+  "exchanges": [
+    {
+      "request": {
+        "method": "GET", "host": "kairo.dev",
+        "path": "/api/receipts/0xabababababababababababababababababababababababababababababababab",
+        "headers": { "accept": "application/json" }
+      },
+      "reply": {
+        "status": 200, "headers": { "content-type": "application/json" },
+        "body": {
+          "hash": "0xabababababababababababababababababababababababababababababababab",
+          "status": "pending_user", "decisionActor": "user", "finalizedAt": 1700000000000,
+          "proposal": {
+            "kind": "claim_rewards", "wallet": "0x1000000000000000000000000000000000000001",
+            "pool": "0x2000000000000000000000000000000000000002", "estimatedRewardUsd": 12.5
+          },
+          "policySnapshot": { "mode": "ask_every" },
+          "decision": { "kind": "requires_approval", "reason": "Approval required.", "rulesApplied": [] }
+        }
+      }
+    }
+  ],
+  "expect": {
+    "data": {
+      "hash": "0xabababababababababababababababababababababababababababababababab",
+      "status": "pending_user", "decisionActor": "user", "finalizedAt": 1700000000000,
+      "proposal": {
+        "kind": "claim_rewards", "wallet": "0x1000000000000000000000000000000000000001",
+        "pool": "0x2000000000000000000000000000000000000002", "estimatedRewardUsd": 12.5
+      },
+      "policySnapshot": { "mode": "ask_every" },
+      "decision": { "kind": "requires_approval", "reason": "Approval required.", "rulesApplied": [] }
+    }
+  }
+}

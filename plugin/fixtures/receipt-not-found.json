@@ -1,0 +1,15 @@
+{
+  "tool": "get_receipt",
+  "args": { "hash": "0xcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd" },
+  "exchanges": [
+    {
+      "request": {
+        "method": "GET", "host": "kairo.dev",
+        "path": "/api/receipts/0xcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+        "headers": { "accept": "application/json" }
+      },
+      "reply": { "status": 404, "headers": { "content-type": "application/json" }, "body": { "error": "not found" } }
+    }
+  ],
+  "expect": { "error": "receipt_not_found" }
+}

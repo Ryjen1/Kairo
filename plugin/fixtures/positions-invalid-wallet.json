@@ -1,0 +1,7 @@
+{
+  "tool": "get_positions",
+  "args": { "wallet": "0x1001" },
+  "exchanges": [],
+  "evm_reads": [],
+  "expect": { "error": "invalid_args" }
+}

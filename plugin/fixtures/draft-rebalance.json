@@ -1,0 +1,29 @@
+{
+  "tool": "propose_action",
+  "args": {
+    "kind": "rebalance",
+    "wallet": "0x1000000000000000000000000000000000000001",
+    "from_pool": "0x2000000000000000000000000000000000000002",
+    "to_pool": "0x4000000000000000000000000000000000000004",
+    "summary": "Draft a move between two pools.",
+    "amount_usd": 120,
+    "projected_impermanent_loss_bps": 90
+  },
+  "exchanges": [],
+  "evm_reads": [],
+  "expect": {
+    "data": {
+      "status": "draft", "saved": false, "executed": false,
+      "draft": {
+        "kind": "rebalance",
+        "wallet": "0x1000000000000000000000000000000000000001",
+        "fromPool": "0x2000000000000000000000000000000000000002",
+        "toPool": "0x4000000000000000000000000000000000000004",
+        "summary": "Draft a move between two pools.",
+        "amountUsd": 120.0,
+        "projectedAprDeltaBps": 0,
+        "projectedImpermanentLossBps": 90
+      }
+    }
+  }
+}

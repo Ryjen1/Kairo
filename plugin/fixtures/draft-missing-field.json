@@ -1,0 +1,11 @@
+{
+  "tool": "propose_action",
+  "args": {
+    "kind": "swap", "summary": "A swap without an output token.",
+    "wallet": "0x1000000000000000000000000000000000000001",
+    "token_in": "0x6000000000000000000000000000000000000006", "amount_in_usd": 45, "expected_amount_out_usd": 44.5
+  },
+  "exchanges": [],
+  "evm_reads": [],
+  "expect": { "error": "invalid_args" }
+}

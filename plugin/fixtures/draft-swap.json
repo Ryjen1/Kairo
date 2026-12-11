@@ -1,0 +1,29 @@
+{
+  "tool": "propose_action",
+  "args": {
+    "kind": "swap",
+    "wallet": "0x1000000000000000000000000000000000000001",
+    "token_in": "0x6000000000000000000000000000000000000006",
+    "token_out": "0x7000000000000000000000000000000000000007",
+    "amount_in_usd": 45,
+    "expected_amount_out_usd": 44.5,
+    "summary": "Draft a swap."
+  },
+  "exchanges": [],
+  "evm_reads": [],
+  "expect": {
+    "data": {
+      "status": "draft", "saved": false, "executed": false,
+      "draft": {
+        "kind": "swap",
+        "wallet": "0x1000000000000000000000000000000000000001",
+        "tokenIn": "0x6000000000000000000000000000000000000006",
+        "tokenOut": "0x7000000000000000000000000000000000000007",
+        "amountInUsd": 45.0,
+        "expectedAmountOutUsd": 44.5,
+        "slippageBps": 50,
+        "summary": "Draft a swap."
+      }
+    }
+  }
+}

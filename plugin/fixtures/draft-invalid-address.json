@@ -1,0 +1,11 @@
+{
+  "tool": "propose_action",
+  "args": {
+    "kind": "remove_liquidity", "summary": "A draft with a nonhex pool address.",
+    "wallet": "0x1000000000000000000000000000000000000001",
+    "pool": "0x200000000000000000000000000000000000000z", "amount_usd": 10
+  },
+  "exchanges": [],
+  "evm_reads": [],
+  "expect": { "error": "invalid_args" }
+}

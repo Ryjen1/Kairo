@@ -1,0 +1,34 @@
+[project]
+publisher = "ryjen1"
+
+[[packages]]
+path = "plugin"
+
+[[agents]]
+name = "kairo-agent"
+display_name = "kairo"
+voice = "agents/kairo-agent.md"
+extends = "aomi/main"
+packages = ["ryjen1/kairo-aerodrome@^0.1"]
+chains = ["base"]
+model_cost = "person"
+audience = "public"
+read_only = true
+# Keep inherited trading, wallet, and scheduling packages out of kairo.
+exclude = [
+  "aomi/fomo",
+  "aomi/gmgn",
+  "aomi/memecoin",
+  "aomi/pump",
+  "aomi/scheduling",
+  "aomi/swig",
+  "aomi/wallets",
+  "tag:bridge",
+  "tag:dex",
+  "tag:lending",
+  "tag:perps",
+  "tag:rwa",
+  "tag:staking",
+  "tag:wallet",
+  "tag:yield",
+]

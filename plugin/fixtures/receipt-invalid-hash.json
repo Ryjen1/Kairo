@@ -1,0 +1,7 @@
+{
+  "tool": "get_receipt",
+  "args": { "hash": "0xabc/decision" },
+  "exchanges": [],
+  "evm_reads": [],
+  "expect": { "error": "invalid_args" }
+}

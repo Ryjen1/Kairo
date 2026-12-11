@@ -1,0 +1,23 @@
+#:schema https://raw.githubusercontent.com/aomi-labs/aomi-sdk/6bbd16f855dca1c257696fed220833951246138d/spec/aomi.schema.json
+[package]
+name = "kairo-aerodrome"
+display_name = "kairo Aerodrome"
+description = "Read curated Aerodrome LP positions on Base, look up public kairo receipts, and draft actions without saving or executing them."
+version = "0.1.0"
+engine = "^1.0"
+chains = ["base"]
+
+[network]
+hosts = ["coins.llama.fi", "kairo.dev"]
+
+[limits]
+# At most 15 view calls per pair across six pairs. Prices are cached per token.
+chain_reads = 90
+http_requests = 5
+
+[tools.get_positions]
+writes = false
+[tools.propose_action]
+writes = false
+[tools.get_receipt]
+writes = false

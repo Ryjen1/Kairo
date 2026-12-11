@@ -1,0 +1,20 @@
+{
+  "tool": "propose_action",
+  "args": {
+    "kind": "add_liquidity", "summary": "Draft adding liquidity.",
+    "wallet": "0x1000000000000000000000000000000000000001",
+    "pool": "0x2000000000000000000000000000000000000002", "amount_usd": 20.5
+  },
+  "exchanges": [],
+  "evm_reads": [],
+  "expect": {
+    "data": {
+      "status": "draft", "saved": false, "executed": false,
+      "draft": {
+        "kind": "add_liquidity", "summary": "Draft adding liquidity.",
+        "wallet": "0x1000000000000000000000000000000000000001",
+        "pool": "0x2000000000000000000000000000000000000002", "amountUsd": 20.5
+      }
+    }
+  }
+}
